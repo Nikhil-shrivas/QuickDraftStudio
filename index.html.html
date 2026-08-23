@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickDraft Studio — References & Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#B8860B; --gold-deep:#8C6508; --cream:#FFFDF8;
+    --line:#E7DCC2; --ink:#2B2620; --ink-soft:#6B6357;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px;}
+  header{position:sticky;top:0;background:var(--cream);border-bottom:1px solid var(--line);z-index:20;}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;}
+  .logo{display:flex;align-items:center;gap:10px;}
+  .logo .logo-img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);}
+  .logo .name{font-family:'Playfair Display',serif;font-weight:700;font-size:1.15rem;}
+  .logo .name span{display:block;font-size:0.6rem;letter-spacing:2px;color:var(--ink-soft);font-family:'Jost',sans-serif;font-weight:500;}
+  nav.links{display:flex;gap:26px;font-size:0.88rem;}
+  nav.links a{color:var(--ink);text-decoration:none;}
+  .cta-btn{background:var(--gold);color:#fff;padding:10px 20px;border-radius:24px;text-decoration:none;font-size:0.85rem;}
+
+  .hero{padding:70px 0 50px;text-align:center;}
+  .hero .eyebrow{font-size:0.78rem;letter-spacing:2px;color:var(--gold-deep);text-transform:uppercase;margin-bottom:16px;}
+  .hero h1{font-family:'Playfair Display',serif;font-size:2.4rem;margin-bottom:14px;}
+  .hero p{color:var(--ink-soft);max-width:44ch;margin:0 auto 26px;}
+  .founder{font-size:0.82rem;color:var(--ink-soft);}
+
+  section{padding:56px 0;border-top:1px solid var(--line);}
+  .section-title{text-align:center;margin-bottom:36px;}
+  .section-title .tag{font-size:0.75rem;letter-spacing:2px;color:var(--gold-deep);text-transform:uppercase;margin-bottom:8px;}
+  .section-title h2{font-family:'Playfair Display',serif;font-size:1.8rem;}
+
+  /* References */
+  .ref-service{margin-bottom:38px;}
+  .ref-service-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:8px;}
+  .ref-service-head h3{font-family:'Playfair Display',serif;font-size:1.15rem;}
+  .ref-service-head .price-tag{font-size:0.82rem;font-weight:600;color:var(--gold-deep);}
+  .ref-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;}
+  .ref-thumb{height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    background:repeating-linear-gradient(45deg,#F3EDDD,#F3EDDD 10px,#EFE8D4 10px,#EFE8D4 20px);
+    border:2px dashed #D8C68F;border-radius:6px;color:#B49A5C;}
+  .ref-thumb .ph-icon{font-size:1.5rem;opacity:0.7;}
+  .ref-thumb .ph-text{font-size:0.65rem;letter-spacing:1px;text-transform:uppercase;font-family:'Jost',sans-serif;}
+
+  /* Services */
+  .price-block{margin-bottom:30px;}
+  .price-block h3{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:14px;color:var(--gold-deep);}
+  table{width:100%;border-collapse:collapse;font-size:0.88rem;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);}
+  th{font-size:0.72rem;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);}
+  td.std{font-weight:600;color:var(--gold-deep);}
+
+  .contact{text-align:center;}
+  .contact .qr-note{border:1px dashed var(--gold);border-radius:10px;padding:20px;max-width:340px;margin:0 auto 20px;font-size:0.85rem;color:var(--ink-soft);}
+  footer{background:var(--ink);color:#EFE7D5;padding:30px 0;text-align:center;font-size:0.8rem;}
+  footer a{color:#EFE7D5;}
+  @media(max-width:640px){nav.links{display:none;} .hero h1{font-size:1.9rem;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+  <img src="images/logo.jpg" alt="QuickDraft Studio Logo" class="logo-img">
+  <div class="name">QuickDraft<span>STUDIO</span></div>
+</div>
+    <nav class="links">
+      <a href="#references">References</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Design and Documentation Service</div>
+    <h1>Design &amp; Drafts —<br>Just a Message Away.</h1>
+    <p>Resumes, posters, menu cards, PPTs and Excel work — designed and delivered online, no visit needed.</p>
+    <div class="founder">Nikhil, Founder</div>
+  </div>
+</section>
+
+<section id="references">
+  <div class="wrap">
+    <div class="section-title">
+      <div class="tag">View References</div>
+      <h2>Our Design Work</h2>
+    </div>
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>Resume</h3><span class="price-tag">Starting ₹150</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>Biodata</h3><span class="price-tag">Starting ₹150</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>CV</h3><span class="price-tag">Starting ₹150</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>Poster</h3><span class="price-tag">Starting ₹175</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>Visiting Card Design</h3><span class="price-tag">Starting ₹150</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>Menu Design</h3><span class="price-tag">Starting ₹300</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>Shop Price List</h3><span class="price-tag">Starting ₹150</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>YouTube Thumbnail</h3><span class="price-tag">Starting ₹150</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>Insta Post</h3><span class="price-tag">Starting ₹100</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <div class="ref-service">
+      <div class="ref-service-head"><h3>PPT Design</h3><span class="price-tag">Starting ₹25/slide</span></div>
+      <div class="ref-photos">
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+        <div class="ref-thumb"><span class="ph-icon">🖼️</span><span class="ph-text">Add Photo</span></div>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:10px;font-size:0.8rem;color:var(--ink-soft);">(Replace these tiles with your actual design photos — 3–4 sample designs per service)</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-title">
+      <div class="tag">Services &amp; Pricing</div>
+      <h2>What It Costs</h2>
+    </div>
+
+    <div class="price-block">
+      <h3>Document Services</h3>
+      <table>
+        <tr><th>Service</th><th>Basic</th><th>Standard</th><th>Premium</th></tr>
+        <tr><td>Resume</td><td>₹150</td><td class="std">₹250</td><td>₹350</td></tr>
+        <tr><td>Biodata</td><td>₹150</td><td class="std">₹250</td><td>₹350</td></tr>
+        <tr><td>CV</td><td>₹150</td><td class="std">₹250</td><td>₹350</td></tr>
+        <tr><td>PDF → Word Typing &amp; Conversion (per page)</td><td>₹30</td><td class="std">₹40</td><td>₹50</td></tr>
+        <tr><td>Document Formatting</td><td>₹100</td><td class="std">₹175</td><td>₹250</td></tr>
+      </table>
+    </div>
+
+    <div class="price-block">
+      <h3>Graphic Design</h3>
+      <p style="font-size:0.82rem;color:var(--ink-soft);margin-bottom:14px;">Basic — 1 Revision &nbsp;·&nbsp; Standard — 2 Revisions &nbsp;·&nbsp; Premium — 4 Revisions</p>
+      <table>
+        <tr><th>Service</th><th>Basic</th><th>Standard</th><th>Premium</th></tr>
+        <tr><td>Poster</td><td>₹175</td><td class="std">₹250</td><td>₹350</td></tr>
+        <tr><td>Visiting Card Design</td><td>₹150</td><td class="std">₹200</td><td>₹250</td></tr>
+        <tr><td>Menu Design</td><td>₹300</td><td class="std">₹450</td><td>₹600</td></tr>
+        <tr><td>Shop Price List</td><td>₹150</td><td class="std">₹225</td><td>₹300</td></tr>
+        <tr><td>YouTube Thumbnail</td><td>₹150</td><td class="std">₹225</td><td>₹300</td></tr>
+        <tr><td>Insta Post</td><td>₹100</td><td class="std">₹150</td><td>₹200</td></tr>
+      </table>
+    </div>
+
+    <div class="price-block">
+      <h3>Office Services</h3>
+      <p style="font-size:0.82rem;color:var(--ink-soft);margin-bottom:14px;">PPT charged per slide</p>
+      <table>
+        <tr><th>Service</th><th>Basic</th><th>Standard</th><th>Premium</th></tr>
+        <tr><td>PPT Design (per slide)</td><td>₹25</td><td class="std">₹30</td><td>₹40</td></tr>
+        <tr><td>Excel Work</td><td>₹400</td><td class="std">₹700</td><td>₹900</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+<div style="width:170px;height:170px;margin:0 auto;">
+  <img src="images/whatsapp-qr.jpg" alt="Scan to chat on WhatsApp" style="width:100%;height:100%;object-fit:contain;border:2px solid #B8860B;border-radius:12px;background:#fff;">
+</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">QuickDraft Studio — Online Service</div>
+</footer>
+
+</body>
+</html>
